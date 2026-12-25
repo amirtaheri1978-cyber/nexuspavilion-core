@@ -4,7 +4,6 @@ import Link from "next/link";
 
 import { NexusPavilionLogo } from "@/components/branding/nexus-pavilion-logo";
 import styles from "@/components/corporate/corporate-about.module.css";
-import { corporateSocialProfiles } from "@/components/corporate/corporate-social-profiles";
 import productStyles from "../intelligent-procurement/product.module.css";
 
 const instrumentSans = Instrument_Sans({
