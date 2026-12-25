@@ -11,6 +11,7 @@ function readSource(relativePath: string) {
 }
 
 const rootPage = readSource("src/app/page.tsx");
+const networkPage = readSource("src/app/products/global-construction-network/page.tsx");
 const productPage = readSource(
   "src/app/products/intelligent-procurement/page.tsx",
 );
@@ -65,6 +66,15 @@ describe("21-03E SEO and AI discoverability contract", () => {
   });
 
   it("limits the sitemap to approved public discovery surfaces", () => {
+    expect(networkPage).toContain("robots: { index: true, follow: true }");
+    expect(networkPage).toContain('const canonical = "https://nexuspavilion.com/products/global-construction-network"');
+    expect(networkPage).toContain("alternates: { canonical }");
+    expect(networkPage).toContain("JSON.stringify(graph)");
+    expect(rootPage).toContain('href="/products/global-construction-network"');
+    const discovery = readSource("public/llms.txt");
+    expect(discovery).toContain("https://nexuspavilion.com/products/global-construction-network");
+    expect(discovery).not.toContain("procurement.nexuspavilion.com/login");
+    expect(sitemap).toContain('url: "https://nexuspavilion.com/products/global-construction-network"');
     expect(sitemap).toContain('url: "https://nexuspavilion.com"');
     expect(sitemap).toContain(
       'url: "https://nexuspavilion.com/about"',

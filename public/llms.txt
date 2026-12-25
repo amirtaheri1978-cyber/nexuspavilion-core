@@ -1,0 +1,14 @@
+# Nexus Pavilion Inc.
+
+> Nexus Pavilion develops software for construction research and procurement.
+
+## Corporate information
+
+- [Company](https://nexuspavilion.com/about): Read about Nexus Pavilion and its approach to software.
+- [Contact](https://nexuspavilion.com/contact): Request a product demonstration or submit a business inquiry.
+
+## Products
+
+- [Global Construction Network](https://nexuspavilion.com/products/global-construction-network): Find manufacturers, products and technical comparisons.
+- [Construction research directory](https://network.nexuspavilion.com/): Review published evidence and product documentation.
+- [Intelligent Procurement](https://nexuspavilion.com/products/intelligent-procurement): Learn how construction buyers request quotations, compare supplier responses and record award decisions.

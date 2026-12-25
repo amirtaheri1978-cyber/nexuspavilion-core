@@ -15,9 +15,9 @@ import { corporateSocialProfiles } from "@/components/corporate/corporate-social
 const instrumentSans = Instrument_Sans({ subsets: ["latin"], variable: "--font-corporate-display", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-corporate-body", display: "swap" });
 
-const CORPORATE_TITLE = "Nexus Pavilion Inc. | Software & Decision Intelligence";
+const CORPORATE_TITLE = "Nexus Pavilion Inc. | Construction Research & Procurement Software";
 const CORPORATE_DESCRIPTION =
-  "Nexus Pavilion Inc. develops software and decision intelligence for complex industries, including its construction procurement platform.";
+  "Explore Global Construction Network for construction product research and Intelligent Procurement for RFQs, supplier comparisons and award decisions.";
 
 export const metadata: Metadata = {
   title: { absolute: CORPORATE_TITLE },
@@ -351,6 +351,9 @@ export default function HomePage() {
               <p className={styles.productCapabilities}>
                 EXHIBITIONS &amp; EVENTS · MANUFACTURER &amp; PRODUCT DISCOVERY · TECHNICAL COMPARISONS · STRUCTURED INDUSTRY INTELLIGENCE
               </p>
+              <Link className={styles.productPreviewLink} href="/products/global-construction-network">
+                How Global Construction Network works
+              </Link>
               <a
                 className={styles.productPreviewLink}
                 href="https://network.nexuspavilion.com/"
