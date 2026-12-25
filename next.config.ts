@@ -2,6 +2,14 @@ import type { NextConfig } from "next";
 import { withSentryConfig } from "@sentry/nextjs";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return ["/sitemap.xml", "/llms.txt"].map((source) => ({
+      source,
+      has: [{ type: "host" as const, value: "procurement\\.nexuspavilion\\.com" }],
+      destination: "https://nexuspavilion.com" + source,
+      permanent: true,
+    }));
+  },
   images: {
     remotePatterns: [
       {
